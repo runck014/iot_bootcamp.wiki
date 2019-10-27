@@ -3,6 +3,6 @@ This wiki provides technical details on the bootcamp. The bootcamp is designed a
 # Starting points
 
 If your goal is to...
-1. 
+1. <> 
 2. Get your RPi3 up and running, start at RPi Software
-3. 
+3. <>
