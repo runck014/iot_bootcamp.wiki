@@ -21,3 +21,5 @@ Next create firewall rules
 * Source IPv4 Source Ranges > 0.0.0.0/0 (insecure for learning purposes only)
 * Specified ports and protocols: select TCP > 5000
 * Save
+
+Finally, go SSH into the web server, clone the repo, `cd` into the web server directory, and run `bash web_server_setup.py`.
