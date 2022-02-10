@@ -11,5 +11,13 @@
 
 Next, we need to allow network access to the VM. For learning purposes, we will allow all IP addresses the option to connect. 
 * Menu Bar Left Side > VPC Network
-* Create VPC network
-* Subnets > automatic
+* Reserve External IP: VPC Network > External IP address > click reserve for flaskapi instance
+
+Next create firewall rules
+* Menu Bar Left Side > VPC Network > Firewall
+* Create Firewall Rule
+* Title: flaskapi
+* Targets: all instances in network
+* Source IPv4 Source Ranges > 0.0.0.0/0 (insecure for learning purposes only)
+* Specified ports and protocols: select TCP > 5000
+* Save
